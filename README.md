@@ -4,7 +4,7 @@ Sitio pÃºblico del proyecto final de Ã©tica de la inteligencia artificial de
 
 - **Portada:** `index.html`
 - **Interfaz interactiva:** `dashboard/`
-- **Informe:** `informe/` (PDF y Word)
+- **Informe:** `informe/` (Word)
 
 Este repositorio solo contiene los archivos publicados. El cÃ³digo, las pruebas y los datos
 del anÃ¡lisis estÃ¡n en un repositorio privado aparte.
