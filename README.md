@@ -1,6 +1,6 @@
 ﻿# AuditorÃ­a Ã©tica: algoritmo de notas tipo Ofqual
 
-Sitio pÃºblico del proyecto final de Ã©tica de la inteligencia artificial de Steven CuÃ©llar.
+Sitio pÃºblico del proyecto final de Ã©tica de la inteligencia artificial de Steven Cuellar Justiniano.
 
 - **Portada:** `index.html`
 - **Interfaz interactiva:** `dashboard/`
